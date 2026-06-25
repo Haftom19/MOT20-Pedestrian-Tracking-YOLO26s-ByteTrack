@@ -1,4 +1,4 @@
-# 🚶 MOT20 Pedestrian Detection and Multi-Object Tracking — YOLO26s + ByteTrack
+# MOT20 Pedestrian Detection and Multi-Object Tracking — YOLO26s + ByteTrack
 
 [![YOLO26s](https://img.shields.io/badge/YOLO26s-Ultralytics-red)](https://docs.ultralytics.com/models/yolo26/) [![ByteTrack](https://img.shields.io/badge/ByteTrack-ECCV%202022-green)](https://github.com/FoundationVision/ByteTrack) [![MOT20](https://img.shields.io/badge/Dataset-MOT20-orange)](https://motchallenge.net/data/MOT20/) [![🤗 Model Hub](https://img.shields.io/badge/🤗-Model%20Hub-blue)](https://huggingface.co/Halftom/mot20-yolo26s-pedestrian) [![🤗 Gradio Demo](https://img.shields.io/badge/🤗-Gradio%20Demo-yellow)](https://huggingface.co/spaces/Halftom/MOT20_YOLOv26_ByteTrack)
 
