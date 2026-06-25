@@ -1,9 +1,9 @@
 # 🚶 MOT20 Pedestrian Detection and Multi-Object Tracking — YOLO26s + ByteTrack
 
-![YOLO26s](https://img.shields.io/badge/YOLO26s-Detector-red)
+![YOLO26s](https://docs.ultralytics.com/models/yolo26#overview)
 ![ByteTrack](https://img.shields.io/badge/ByteTrack-Tracker-green)
 ![MOT20](https://img.shields.io/badge/Dataset-MOT20-orange)
-![HuggingFace](https://img.shields.io/badge/🤗-Model%20%2B%20Demo-yellow)
+![HuggingFace](https://huggingface.co/spaces/Halftom/MOT20_YOLOv26_ByteTrack)
 
 An end-to-end pedestrian detection and multi-object tracking pipeline built on the **MOT20 benchmark**, one of the most challenging datasets for crowded-scene analysis. The project fine-tunes a **YOLO26s** detector for pedestrian detection, performs multi-object tracking with **ByteTrack**, evaluates performance using **TrackEval**, and deploys the trained model through **Hugging Face Model Hub** and an interactive **Gradio Space**.
 
@@ -87,10 +87,11 @@ The detector achieved high precision and recall while maintaining strong localis
 
 ![Detection Metrics](result/detection_chart.png)
 
+*The YOLO26s detector achieved 94.57% Precision, 91.30% Recall, 92.10% mAP@0.5, and 67.49% mAP@0.5:0.95 on the MOT20-02 validation split*
+
 ### Detection Samples
 
 <img width="771" height="425" alt="detection_sample" src="https://github.com/user-attachments/assets/45be980b-feb8-431c-95d7-2762b5a81fc0" />
-
 
 *Detection examples showing pedestrian bounding boxes with confidence scores predicted by YOLO26s.*
 
@@ -215,11 +216,9 @@ mot20-yolo26-bytetrack/
 
 # Future Improvements
 
-* Train at **1280×1280** resolution to improve small pedestrian detection.
 * Evaluate transformer-based detectors such as **RT-DETR** and compare with YOLO26s.
 * Integrate **BoT-SORT** or **StrongSORT** for appearance-based Re-ID tracking.
-* Optimise ByteTrack parameters to improve HOTA and reduce identity fragmentation.
-* Accelerate inference using ONNX/TensorRT for real-time deployment.
+
 
 ---
 
@@ -241,5 +240,5 @@ MIT License
 **Haftom Solomon**
 
 * GitHub: https://github.com/Haftom19
-* Hugging Face: https://huggingface.co/Haftom19
-* LinkedIn
+* Hugging Face: https://huggingface.co/spaces/Halftom/MOT20_YOLOv26_ByteTrack
+* LinkedIn : https://www.linkedin.com/in/haftom-solomon-76645419b/
