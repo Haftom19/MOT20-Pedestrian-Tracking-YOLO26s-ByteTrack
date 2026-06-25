@@ -1,0 +1,6 @@
+names:
+- person
+nc: 1
+path: /content/drive/MyDrive/MOT20_project/Data/mot20_yolo
+train: images/train
+val: images/val

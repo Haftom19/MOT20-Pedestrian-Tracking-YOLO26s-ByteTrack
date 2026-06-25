@@ -1,0 +1,28 @@
+# Core
+ultralytics>=8.3
+torch>=2.0
+torchvision>=0.15
+opencv-python
+numpy
+pandas
+Pillow
+
+# ByteTrack — install with: pip install bytetracker --no-deps
+bytetracker
+lap
+cython_bbox
+filterpy
+loguru
+thop
+ninja
+
+# Evaluation
+trackeval @ git+https://github.com/JonathonLuiten/TrackEval.git
+
+# Visualisation
+matplotlib
+seaborn
+
+# HuggingFace deployment
+huggingface_hub
+gradio
