@@ -1,9 +1,14 @@
 # 🚶 MOT20 Pedestrian Detection and Multi-Object Tracking — YOLO26s + ByteTrack
 
-![YOLO26s](https://docs.ultralytics.com/models/yolo26#overview)
-![ByteTrack](https://img.shields.io/badge/ByteTrack-Tracker-green)
-![MOT20](https://img.shields.io/badge/Dataset-MOT20-orange)
-![HuggingFace](https://huggingface.co/spaces/Halftom/MOT20_YOLOv26_ByteTrack)
+[![YOLO26s](https://img.shields.io/badge/YOLO26s-Ultralytics-red)](https://docs.ultralytics.com/models/yolo26/)
+
+[![ByteTrack](https://img.shields.io/badge/ByteTrack-ECCV%202022-green)](https://github.com/FoundationVision/ByteTrack)
+
+[![MOT20](https://img.shields.io/badge/Dataset-MOT20-orange)](https://motchallenge.net/data/MOT20/)
+
+[![🤗 Hugging Face Demo](https://img.shields.io/badge/🤗-Gradio%20Demo-yellow)](https://huggingface.co/spaces/Halftom/MOT20_YOLOv26_ByteTrack)
+
+[![🤗 Model Hub](https://img.shields.io/badge/🤗-Model%20Hub-blue)](https://huggingface.co/Halftom/mot20-yolo26s-pedestrian)
 
 An end-to-end pedestrian detection and multi-object tracking pipeline built on the **MOT20 benchmark**, one of the most challenging datasets for crowded-scene analysis. The project fine-tunes a **YOLO26s** detector for pedestrian detection, performs multi-object tracking with **ByteTrack**, evaluates performance using **TrackEval**, and deploys the trained model through **Hugging Face Model Hub** and an interactive **Gradio Space**.
 
