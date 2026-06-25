@@ -1,6 +1,6 @@
 names:
 - person
 nc: 1
-path: /content/drive/MyDrive/MOT20_project/Data/mot20_yolo
+path: /content/drive/MyDrive/MOT20_project/Data/mot20_yolo #add your own path
 train: images/train
 val: images/val
