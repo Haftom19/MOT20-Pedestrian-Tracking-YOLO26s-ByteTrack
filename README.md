@@ -185,7 +185,7 @@ mot20-yolo26-bytetrack/
 │
 ├── notebooks/
 │   ├── MOT20_Pipeline.ipynb
-│   └── Training_YOLO26.ipynb
+│   └── Training_YOLO26.ipynb (for kaggle)
 │
 ├── scripts/
 │   ├── mot20_to_yolo26.py
