@@ -219,12 +219,12 @@ mot20-yolo26-bytetrack/
 
 ---
 
-# References
+## References
 
-* ByteTrack — Zhang et al., ECCV 2022
-* MOT20 — Dendorfer et al., 2020
-* TrackEval — Luiten et al.
-* Ultralytics YOLO
+- [ByteTrack — Zhang et al., ECCV 2022](https://github.com/FoundationVision/ByteTrack)
+- [MOT20 — Dendorfer et al., 2020](https://motchallenge.net/data/MOT20/)
+- [TrackEval — Luiten et al.](https://github.com/JonathonLuiten/TrackEval)
+- [Ultralytics YOLO26 Documentation](https://docs.ultralytics.com/models/yolo26/)
 
 ---
 
@@ -234,8 +234,8 @@ MIT License
 
 ---
 
-**Haftom Solomon**
+---
 
-* GitHub: https://github.com/Haftom19
-* Hugging Face: https://huggingface.co/spaces/Halftom/MOT20_YOLOv26_ByteTrack
-* LinkedIn : https://www.linkedin.com/in/haftom-solomon-76645419b/
+**Haftom Solomon** · [GitHub](https://github.com/Haftom19) · [🤗 Hugging Face Model](https://huggingface.co/Halftom/mot20-yolo26s-pedestrian) · [🚀 Hugging Face Space](https://huggingface.co/spaces/Halftom/MOT20_YOLOv26_ByteTrack) · [LinkedIn](https://www.linkedin.com/in/haftom-solomon-76645419b/)
+
+
