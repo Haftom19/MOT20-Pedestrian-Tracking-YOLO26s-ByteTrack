@@ -89,7 +89,8 @@ The detector achieved high precision and recall while maintaining strong localis
 
 ### Detection Samples
 
-![Detection Samples](result/detection_samples.png)
+<img width="771" height="425" alt="detection_sample" src="https://github.com/user-attachments/assets/45be980b-feb8-431c-95d7-2762b5a81fc0" />
+
 
 *Detection examples showing pedestrian bounding boxes with confidence scores predicted by YOLO26s.*
 
@@ -130,6 +131,10 @@ The pipeline achieved strong localisation (**LocA = 85.0%**) and detection preci
 *Representative frames from MOT20-02 showing colour-coded ByteTrack identities and ground-truth annotations.*
 
 ### Tracking Demonstration
+
+
+https://github.com/user-attachments/assets/12cdab1c-6d0d-4aa1-b0df-62a5bdbccb2a
+
 
 
 *Tracking results showing persistent Person-ID labels and unique colours assigned to each pedestrian.*
