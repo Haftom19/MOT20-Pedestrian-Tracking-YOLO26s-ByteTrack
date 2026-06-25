@@ -14,6 +14,7 @@ An end-to-end pedestrian detection and multi-object tracking pipeline built on t
 ```text
 MOT20 Dataset → Convert → Verify → Train YOLO26s → Validate → ByteTrack Inference → TrackEval → Visualise → Deploy
 ```
+<img width="870" height="167" alt="MOT20_YOLO_BYtTrack pipeline" src="https://github.com/user-attachments/assets/a6772579-af13-4be9-8522-e1dee6c85144" />
 
 ---
 
@@ -78,17 +79,17 @@ The detector achieved high precision and recall while maintaining strong localis
 
 ### Training Curves
 
-![Training Curves](results/results.png)
+![Training Curves](result/results.png)
 
 *Training and validation curves showing decreasing losses and improving Precision, Recall, and mAP, indicating successful convergence.*
 
 ### Detection Metrics
 
-![Detection Metrics](results/detection_chart.png)
+![Detection Metrics](result/detection_chart.png)
 
 ### Detection Samples
 
-![Detection Samples](results/detection_samples.png)
+![Detection Samples](result/detection_samples.png)
 
 *Detection examples showing pedestrian bounding boxes with confidence scores predicted by YOLO26s.*
 
@@ -120,17 +121,16 @@ The pipeline achieved strong localisation (**LocA = 85.0%**) and detection preci
 
 ### TrackEval Metrics
 
-![TrackEval Metrics](results/metrics_chart.png)
+![TrackEval Metrics](result/metrics_chart.png)
 
 ### Sample Tracking Frames
 
-![Tracking Samples](results/sample_frames.png)
+![Tracking Samples](result/sample_frames.png)
 
 *Representative frames from MOT20-02 showing colour-coded ByteTrack identities and ground-truth annotations.*
 
 ### Tracking Demonstration
 
-![Tracking Demo](results/tracking_demo.gif)
 
 *Tracking results showing persistent Person-ID labels and unique colours assigned to each pedestrian.*
 
