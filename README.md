@@ -143,7 +143,7 @@ https://github.com/user-attachments/assets/12cdab1c-6d0d-4aa1-b0df-62a5bdbccb2a
 
 ### 🤗 Model Hub
 
-https://huggingface.co/Haftom19/mot20-yolo26s-pedestrian
+[https://huggingface.co/Haftom19/mot20-yolo26s-pedestrian](https://huggingface.co/Halftom/mot20-yolo26s-pedestrian)
 
 ### 🚀 Gradio Space
 
