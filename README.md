@@ -147,7 +147,7 @@ https://huggingface.co/Haftom19/mot20-yolo26s-pedestrian
 
 ### 🚀 Gradio Space
 
-https://huggingface.co/spaces/Haftom19/MOT20_YOLOv26_ByteTrack
+[https://huggingface.co/spaces/Haftom19/MOT20_YOLOv26_ByteTrack](https://huggingface.co/spaces/Halftom/MOT20_YOLOv26_ByteTrack)
 
 The interactive Gradio application allows users to upload a pedestrian video, adjust inference parameters, and generate detection, tracking, and performance statistics.
 
